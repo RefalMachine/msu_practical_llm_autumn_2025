@@ -1,0 +1,1 @@
+# msu_practical_llm_autumn_2025
